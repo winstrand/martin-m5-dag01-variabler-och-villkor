@@ -53,6 +53,16 @@ console.log(`Varav moms (12%): ${momsDel.toFixed(2)} kr`)
 // STEG 5 ------------------------------------------------------------
 // TODO: skapa ärStudent (boolean, true). Om ärStudent är true: rabatt 10 %.
 // TODO: räkna ut attBetala (number) och skriv ut "Att betala: ... kr"
+const isStudent: boolean = true
+if (isStudent) {
+  let rabatt: number = summa * 0.1
+  let attBetala: number = summa - rabatt
+
+  console.log(`Studentrabatt: ${rabatt.toFixed(2)} kr`)
+  console.log(`Att betala: ${summa - rabatt} kr`)
+} else {
+  console.log('Sorry, men du är inte student så du får betala fullpris!!')
+}
 
 // STEG 6 ------------------------------------------------------------
 // TODO: skapa veckodag (string, "lördag") och klockslag (number, 15)
