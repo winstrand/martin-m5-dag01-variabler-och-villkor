@@ -24,6 +24,19 @@ console.log(kafeNamn)
 //       Typerna heter string, number, boolean, undefined och null
 // TODO: skriv ut typeof för alla fem på en rad (tips: separera med komma)
 // TODO: prova att ge number-variabeln en text. Vad säger TypeScript?
+const myString: string = 'Liftarens Guide till ...'
+const myNumber: number = 42
+const myBoolean: boolean = true
+const myUndefined: undefined = undefined
+const myNull: null = null
+
+console.log(typeof myString)
+console.log(typeof myNumber)
+console.log(typeof myBoolean)
+console.log(typeof myUndefined)
+console.log(typeof myNull)
+myNumber = 'Tomteboda'
+const mySecondNumber: number = 'Tomteboda 2 ...'
 
 // STEG 4 ------------------------------------------------------------
 // TODO: räkna ut summa = antalBullar * prisBulle + antalKaffe * prisKaffe
