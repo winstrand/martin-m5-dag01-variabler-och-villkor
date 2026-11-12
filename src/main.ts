@@ -35,8 +35,8 @@ console.log(typeof myNumber)
 console.log(typeof myBoolean)
 console.log(typeof myUndefined)
 console.log(typeof myNull)
-myNumber = 'Tomteboda'
-const mySecondNumber: number = 'Tomteboda 2 ...'
+//myNumber = 'Tomteboda'  // Ger felmedelande ts2588
+//const mySecondNumber: number = 'Tomteboda 2 ...' // Ger felmedelande ts2322 och ts6133
 
 // STEG 4 ------------------------------------------------------------
 // TODO: räkna ut summa = antalBullar * prisBulle + antalKaffe * prisKaffe
@@ -44,6 +44,11 @@ const mySecondNumber: number = 'Tomteboda 2 ...'
 // TODO: skriv ut "Summa: ... kr" och "Varav moms (12 %): ... kr"
 //       Moms ska ha två decimaler (toFixed(2))
 //       Håll musen över momsDel.toFixed(2). Vilken typ ger toFixed?
+//          toFixed returnerar typen 'string'
+let summa = antalBullar * prisBulle + antalKaffe * prisKaffe
+let momsDel = (summa * 0.12) / 1.12
+console.log(`Summa: ${summa} kr`)
+console.log(`Varav moms (12%): ${momsDel.toFixed(2)} kr`)
 
 // STEG 5 ------------------------------------------------------------
 // TODO: skapa ärStudent (boolean, true). Om ärStudent är true: rabatt 10 %.
