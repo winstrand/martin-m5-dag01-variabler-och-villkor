@@ -12,6 +12,12 @@ console.log('Hej från Kafé Kardemumma')
 // TODO: skapa variablerna antalBullar (2) och antalKaffe (1) med let, båda number
 // TODO: skriv ut kafeNamn
 //       Skriv typen själv, till exempel:  const kafeNamn: string = "..."
+const kafeNamn: string = 'Kafé Kardemumma'
+const prisBulle: number = 35
+const prisKaffe: number = 32
+let antalBullar = 2,
+  antalKaffe = 1
+console.log(kafeNamn)
 
 // STEG 3 ------------------------------------------------------------
 // TODO: skapa en string, ett number, en boolean, en undefined och en null
