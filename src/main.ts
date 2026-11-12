@@ -68,6 +68,19 @@ if (isStudent) {
 // TODO: skapa veckodag (string, "lördag") och klockslag (number, 15)
 // TODO: avgör om kaféet är öppet (boolean): vardagar 7–18, helger 9–16
 // TODO: skriv ut "Öppet just nu: ja" eller "Öppet just nu: nej"
+let weekday: string = 'lördag'
+let time: number = 15
+let coffeHousOpen: boolean = false
+let coffeHousStatus: string = 'nej'
+if (
+  ((weekday == 'lördag' || weekday == 'söndag') && time >= 9 && time <= 16) ||
+  (weekday != 'lördag' && weekday != 'söndag' && time >= 7 && time <= 18)
+) {
+  coffeHousOpen = true
+  coffeHousStatus = 'ja'
+}
+
+console.log(`Öppet just nu: ${coffeHousStatus}`)
 
 // STEG 7 ------------------------------------------------------------
 // TODO: se README. Gissa först, kör sedan.
