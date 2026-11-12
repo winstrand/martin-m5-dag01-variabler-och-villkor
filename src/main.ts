@@ -86,3 +86,31 @@ console.log(`Öppet just nu: ${coffeHousStatus}`)
 
 // STEG 7 ------------------------------------------------------------
 // TODO: se README. Gissa först, kör sedan.
+
+/*
+| Uttryck             | Min gissning                    | Det som hände                | Vad sa TypeScript?            | Hade jag rätt? |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `"5" + 3`           | skriver ut sträng, 53           | sriver ut 53                 | ingen kommentar               |   ja      |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `"5" - 3`           | Gör en beräkning (5-3 = 2)      | skriver ut 2                 | Typeskript borde klaga på att |   ja      | Error: The left-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+|                     |                                 |                              | första värdet är sträng       |           |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `true + 1`          | 1 +1 = 2 så två som utskrift    | skriver ut 2                 | Kan vara prob. pga true är    |    ja     | Error: Operator '+' cannot be applied to types 'boolean' and 'number'.
+|                     |                                 |                              | inte alltid 1                 |           |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `0.1 + 0.2`         | summera de två värdena 0.30..01 | utskrift 0.30000000000000004 | ingen kommentar               | I princip |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `"" === 0`          | tomsträng är inte ekvivalent    | utskrift false               | Borde klaga på jämförelse str |   ja      | Error: This comparison appears to be unintentional because the types 'string' and 'number' have no overlap.
+|                     | med noll alltså falskt          |                              | och num                       |           |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+| `null == undefined` | null är inte lika med           | true                         | ingen kommentar               |  NEJ      | Warning: Unexpected constant binary expression. Compares constantly with the left-hand side of the `==`.
+|                     | undefined så falskt (0)         |                              |                               |           |
+| ------------------- | ------------------------------- | ---------------------------- | ----------------------------- | --------- |
+*/
+
+console.log('5' + 3)
+console.log('5' - 3)
+console.log(true + 1)
+console.log(0.1 + 0.2)
+console.log('' === 0)
+console.log(null == undefined)
