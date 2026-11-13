@@ -109,8 +109,13 @@ console.log(`Öppet just nu: ${coffeHousStatus}`)
 */
 
 console.log('5' + 3)
+// @ts-expect-error
 console.log('5' - 3)
+// @ts-expect-error
 console.log(true + 1)
 console.log(0.1 + 0.2)
+// @ts-expect-error
 console.log('' === 0)
 console.log(null == undefined)
+
+//@ts-expect-error Ett fantastiskt verktyg!!!
